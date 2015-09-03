@@ -31,6 +31,7 @@ $ clowder fix -v v0.1 # Fix new version of clowder.yaml
 ```
 
 ```bash
+$ COMMAND='git status'
 $ clowder forall -c "$COMMAND" # Run "$COMMAND" in all project directories
 $ clowder forall -g clang llvm -c "$COMMAND" # Run "$COMMAND" in all project directories
 ```
