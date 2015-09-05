@@ -1,6 +1,6 @@
 ```bash
 clowder forall -c <COMMAND>
-clowder forall -g <GROUPS>... -c <COMMAND>
+clowder forall -g <GROUPS> -c <COMMAND>
 ```
 
 ## Description

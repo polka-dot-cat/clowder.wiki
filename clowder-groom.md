@@ -1,5 +1,6 @@
 ```bash
 clowder groom
+clowder groom -g <GROUPS>
 ```
 
 ## Description
@@ -10,4 +11,5 @@ clowder groom
 
 ```bash
 $ clowder groom
+$ clowder groom -g clang llvm
 ```

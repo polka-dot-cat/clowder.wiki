@@ -1,5 +1,6 @@
 ```bash
 clowder stash
+$ clowder stash -g <GROUPS>
 ```
 
 ## Description
@@ -9,5 +10,6 @@ clowder stash
 ## Usage
 
 ```bash
-$ clowder stash 
+$ clowder stash
+$ clowder stash -g clang llvm
 ```
