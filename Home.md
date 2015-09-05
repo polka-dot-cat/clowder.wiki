@@ -52,8 +52,7 @@ See [[clowder fix]]
 ---
 
 ```bash
-$ COMMAND='git status'
-$ clowder forall -c "$COMMAND"
-$ clowder forall -g clang llvm -c "$COMMAND"
+$ clowder forall -c 'git status'
+$ clowder forall -g clang llvm -c 'git status'
 ```
 See [[clowder forall]]
