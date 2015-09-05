@@ -2,11 +2,11 @@
 clowder groom
 ```
 
-# Description
+## Description
 
 
 
-# Usage
+## Usage
 
 ```bash
 $ clowder groom # Discard any changes in projects

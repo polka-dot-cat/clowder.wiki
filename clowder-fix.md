@@ -2,11 +2,11 @@
 clowder fix -v <NAME>
 ```
 
-# Description
+## Description
 
 
 
-# Usage
+## Usage
 
 ```bash
 $ clowder fix -v v0.1 # Fix new version of clowder.yaml

@@ -2,11 +2,11 @@
 clowder sync
 ```
 
-# Description
+## Description
 
 
 
-# Usage
+## Usage
 
 ```bash
 $ clowder sync
