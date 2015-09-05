@@ -45,7 +45,7 @@ See [[clowder stash]]
 ---
 
 ```bash
-$ clowder fix -v v0.1
+$ clowder fix v0.1
 ```
 See [[clowder fix]]
 

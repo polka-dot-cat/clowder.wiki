@@ -1,5 +1,5 @@
 ```bash
-clowder fix -v <NAME>
+clowder fix <NAME>
 ```
 
 ## Description
@@ -9,5 +9,5 @@ clowder fix -v <NAME>
 ## Usage
 
 ```bash
-$ clowder fix -v v0.1
+$ clowder fix v0.1
 ```
