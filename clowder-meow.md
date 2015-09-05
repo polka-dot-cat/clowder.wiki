@@ -9,5 +9,5 @@ clowder meow
 ## Usage
 
 ```bash
-$ clowder meow # print status of projects
+$ clowder meow
 ```

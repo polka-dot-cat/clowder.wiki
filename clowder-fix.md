@@ -9,5 +9,5 @@ clowder fix -v <NAME>
 ## Usage
 
 ```bash
-$ clowder fix -v v0.1 # Fix new version of clowder.yaml
+$ clowder fix -v v0.1
 ```

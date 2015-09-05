@@ -9,5 +9,5 @@ clowder groom
 ## Usage
 
 ```bash
-$ clowder groom # Discard any changes in projects
+$ clowder groom
 ```

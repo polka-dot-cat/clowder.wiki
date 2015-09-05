@@ -13,5 +13,5 @@ clowder herd -v <NAME>
 ```bash
 $ clowder herd
 $ clowder herd -g clang llvm
-$ clowder herd -v v0.1 # Check out fixed version
+$ clowder herd -v v0.1
 ```

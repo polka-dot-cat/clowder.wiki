@@ -9,5 +9,5 @@ clowder stash
 ## Usage
 
 ```bash
-$ clowder stash # Stash any changes in projects
+$ clowder stash 
 ```

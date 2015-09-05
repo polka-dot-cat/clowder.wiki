@@ -10,7 +10,6 @@ clowder forall -g <GROUPS>... -c <COMMAND>
 ## Usage
 
 ```bash
-$ COMMAND='git status'
-$ clowder forall -c "$COMMAND" # Run "$COMMAND" in all project directories
-$ clowder forall -g clang llvm -c "$COMMAND" # Run "$COMMAND" in all project directories
+$ clowder forall -c 'git status'
+$ clowder forall -g clang llvm -c 'git status'
 ```
