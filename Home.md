@@ -1,3 +1,5 @@
+### Overview
+
 ```bash
 $ clowder breed https://github.com/jrgoodle/llvm-projects.git
 ```
@@ -15,35 +17,35 @@ See [[clowder sync]]
 ```bash
 $ clowder herd
 $ clowder herd -g clang llvm
-$ clowder herd -v v0.1 # Check out fixed version
+$ clowder herd -v v0.1
 ```
 See [[clowder herd]]
 
 ---
 
 ```bash
-$ clowder meow # print status of projects
+$ clowder meow
 ```
 See [[clowder meow]]
 
 ---
 
 ```bash
-$ clowder groom # Discard any changes in projects
+$ clowder groom
 ```
 See [[clowder groom]]
 
 ---
 
 ```bash
-$ clowder stash # Stash any changes in projects
+$ clowder stash
 ```
 See [[clowder stash]]
 
 ---
 
 ```bash
-$ clowder fix -v v0.1 # Fix new version of clowder.yaml
+$ clowder fix -v v0.1
 ```
 See [[clowder fix]]
 
@@ -51,7 +53,7 @@ See [[clowder fix]]
 
 ```bash
 $ COMMAND='git status'
-$ clowder forall -c "$COMMAND" # Run "$COMMAND" in all project directories
-$ clowder forall -g clang llvm -c "$COMMAND" # Run "$COMMAND" in all project directories
+$ clowder forall -c "$COMMAND"
+$ clowder forall -g clang llvm -c "$COMMAND"
 ```
 See [[clowder forall]]
