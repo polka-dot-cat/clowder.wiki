@@ -1,6 +1,6 @@
 ```bash
-clowder forall -c <COMMAND>
-clowder forall -g <GROUPS> -c <COMMAND>
+clowder forall <COMMAND>
+clowder forall <COMMAND> -g <GROUPS>
 ```
 
 ## Description
@@ -10,6 +10,6 @@ clowder forall -g <GROUPS> -c <COMMAND>
 ## Usage
 
 ```bash
-$ clowder forall -c 'git status'
-$ clowder forall -g clang llvm -c 'git status'
+$ clowder forall 'git status'
+$ clowder forall 'git status' -g clang llvm
 ```
