@@ -1,6 +1,7 @@
 ```bash
 clowder stash
-$ clowder stash -g <GROUPS>
+clowder stash -g <GROUPS>
+clowder stash -p <PROJECTS>
 ```
 
 ## Description
@@ -12,4 +13,5 @@ $ clowder stash -g <GROUPS>
 ```bash
 $ clowder stash
 $ clowder stash -g clang llvm
+$ clowder stash -p llvm-mirror/clang llvm-mirror/llvm
 ```
